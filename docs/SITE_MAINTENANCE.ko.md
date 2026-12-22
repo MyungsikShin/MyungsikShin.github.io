@@ -1,12 +1,12 @@
 # 학술 홈페이지 관리
 
-| 항목 | 수정할 파일 |
-| --- | --- |
-| 영문 소개 | `_pages/about.md` |
-| 연구 관심 분야와 방법 | `_pages/research.md` |
-| 공개 CV | `_pages/cv.md` |
-| 사이트 주소, 테마, 기능 | `_config.yml` |
-| Ruby 버전 | `.ruby-version` |
+| 항목                    | 수정할 파일          |
+| ----------------------- | -------------------- |
+| 영문 소개               | `_pages/about.md`    |
+| 연구 관심 분야와 방법   | `_pages/research.md` |
+| 공개 CV                 | `_pages/cv.md`       |
+| 사이트 주소, 테마, 기능 | `_config.yml`        |
+| Ruby 버전               | `.ruby-version`      |
 
 `main`에 변경을 올리면 **Deploy site**가 빌드, 배포, 공개 페이지 확인을 실행한다. 수동 배포는 **Actions → Deploy site → Run workflow**에서 `main`을 선택한다. Pages의 게시 소스는 **GitHub Actions**를 사용한다.
 
