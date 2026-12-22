@@ -20,4 +20,4 @@ npm ci
 bundle exec jekyll serve
 ```
 
-배포 후 확인은 **Deploy site**에 포함되어 있다. 전체 생성물의 로컬 링크 검사인 **Check for broken links on site**는 필요할 때 Actions에서 실행한다. Docker 이미지와 배지 자동 갱신은 상위 템플릿 유지보수용이다.
+배포 후 **Deploy site**에서 모바일 화면과 터치 메뉴를 자동으로 확인한다. 프로필 이미지는 `assets/profile/profile-placeholder.png`에 있다. 다른 이미지로 바꿀 때는 `_pages/about.md`의 이미지 경로와 대체 텍스트를 함께 수정한다. 전체 생성물의 로컬 링크 검사인 **Check for broken links on site**는 필요할 때 Actions에서 실행한다. Docker 이미지와 배지 자동 갱신은 상위 템플릿 유지보수용이다.

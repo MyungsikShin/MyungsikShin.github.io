@@ -7,4 +7,8 @@ subtitle: >-
   Department of Social Welfare, Seoul National University
 ---
 
-I study how social policies shape economic security, access to care, and well-being in later life. My research interests include population aging, long-term care, and the distribution of public benefits. I am interested in using administrative data and quantitative methods to evaluate policies for older adults.
+<img src="{{ '/assets/profile/profile-placeholder.png' | relative_url }}" class="rounded-circle mb-3" width="112" height="112" alt="">
+
+I study how long-term care and income support policies shape later life in South Korea. I am especially interested in who receives public benefits, who faces barriers to care, and how those differences matter for health and economic security.
+
+My training in social welfare and applied data science informs how I approach these questions. I use administrative and survey data to evaluate social programs and examine how access and outcomes vary across groups.

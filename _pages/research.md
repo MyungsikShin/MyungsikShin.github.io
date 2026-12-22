@@ -8,11 +8,14 @@ nav_order: 1
 
 ## Research interests
 
-- Population aging and well-being in later life
-- Long-term care policy and access to care
-- Distribution of public benefits and inequality
-- Income security and retirement
+### Long-term care and access to services
+
+I am interested in how the organization of long-term care and community-based support affects access to services, health care use, and well-being in later life.
+
+### Public benefits and economic security
+
+I study how public benefits are distributed across older adults and how income support and retirement policies can reduce or reinforce economic inequality in later life.
 
 ## Methods
 
-Policy evaluation, administrative data analysis, survey research, and machine learning.
+I use administrative records and survey data for quantitative policy evaluation. I am also interested in how predictive modeling can inform social welfare research.
